@@ -4,7 +4,7 @@
 ---
 # Unfinished Sections : 
 ---
-## User Interface
+`## User Interface
 - **[UI Overview](UI-Overview)**
 - **[Display Objects](UI-Display-Objects)**
 - **[Buttons & Controls](UI-Buttons-Controls)**
@@ -90,4 +90,4 @@
 - **[Changelog](Resources-Changelog)**
 - **[Known Limitations](Resources-Known-Limitations)**
 - **[Community Links](Resources-Community)**
-- **[Contributing](Resources-Contributing)**
+- **[Contributing](Resources-Contributing)**`
