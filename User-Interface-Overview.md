@@ -35,7 +35,6 @@ Limitations: Can be quite time-consuming if you are starting from scratch, very 
 
 
 ### See Also
-[Custom UI Functions](Forums-UI-Examples)
-[Home](Home)
+[Custom UI Functions](Forums-UI-Examples)  
 
 *Part of the [LXTater Devkitapedia](Home); Last updated 2026 - [Source on GitHub](https://github.com/LXTater/ma3-plugin-devkitapedia/)*
