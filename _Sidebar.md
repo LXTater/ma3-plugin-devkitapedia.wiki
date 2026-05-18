@@ -1,10 +1,11 @@
 # LXTater's MA3 DevKit
 ## ShowData
 - **[Attribute Definitions Dump](attribute-def-dump)**
+## User Interface
+- **[UI Overview](UI-Overview)**
 ---
 # Unfinished Sections : 
 ```## User Interface
-- **[UI Overview](UI-Overview)**
 - **[Display Objects](UI-Display-Objects)**
 - **[Buttons & Controls](UI-Buttons-Controls)**
 - **[Popup & Confirm Dialogs](UI-Popups)**
