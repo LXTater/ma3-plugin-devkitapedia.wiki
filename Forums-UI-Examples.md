@@ -12,7 +12,7 @@ Note to developers: If you do not wish to have your worked included here, please
    2. [Contact-Me](https://lxtater.com/contact/)  
    3. [Submit Code Removal Request](https://github.com/LXTater/ma3-plugin-devkitapedia/issues/new?template=coderemoval.yml)  
 
-### Download .XML Document:
+### Download Plugin Import .XML:
 [Download Here](https://github.com/LXTater/ma3-plugin-devkitapedia/blob/main/wiki/UI/ForumsPost/UIExamplePlugins.xml)
 
 
