@@ -33,7 +33,6 @@ Every claim in this repo is marked with one of three tiers.
 If an entry doesn't have a badge, treat it as `PROVISIONAL`.
 
 ---
-# !!! UNDER DEVELOPMENT !!!
 ## Boundary markers
 
 Some techniques go beyond what MA officially supports. These are marked clearly so you know what you're getting into.
@@ -47,56 +46,31 @@ Some techniques go beyond what MA officially supports. These are marked clearly 
 | `[AI] AI Involvement` | If a certain task, plugin, etc has been created entirley by AI, or if generative AI was utilized and not 100% human vetted, it will have this tag.  |
 
 ---
-# !!! UNDER DEVELOPMENT !!!
 ## Tested on
 
 - **grandMA3 onPC v2.3.2.0**, Windows 111
 - Hardware testing done on an i9-13900K / RTX 4080 Super
 - **GrandMA3 Full Size v2.3.2.0
-
-Results may differ on older software versions, real console hardware, or MA3 onPC on macOS. Version-specific notes are included where known.
-
 ---
-# !!! UNDER DEVELOPMENT !!!
-## Repo structure
-
-```
-ma3-plugin-devkitapedia/
-├── wiki/                    # All knowledge base entries
-├── probes/                  # Minimal test plugins (one hypothesis each)
-├── devtools/                # Utility plugins and HTML dev panels
-├── assets/                  # Screenshots, diagrams
-├── prompts/                 # AI session prompts used during research
-└── README.md
-```
-
----
-# !!! UNDER DEVELOPMENT !!!
-## How to use the probes
-
-Each probe is a standalone MA3 plugin. Install like any plugin:
-
-
----
-# !!! UNDER DEVELOPMENT !!!
 ## Who
 
-**LXTater** — Lighting Design, Programmer, and very very tired of guessing.
+**LXTater** — Lighting Design, Programmer, and very very tired of guessing.  
+
+
+
 
 ---
----
-# !!! UNDER DEVELOPMENT !!!
+
 ## AI Declreation
 
 AI has been utilized in this project. For the sake of transparency, a [AI] label will be added to anything that generative AI was used for.
 The current use of AI in this project has been limited to: Data Parsing (Scanning through MA UI Files/Backend), and with help organizing and creating the MDs for this wiki.
 
 ---
-# !!! UNDER DEVELOPMENT !!!
+
 ## Disclaimer
 
 This is an unofficial community resource. Not affiliated with or endorsed by MA Lighting. All findings are based on reverse-engineering the publicly installed software on the developer's own machine. No proprietary source code is redistributed — only descriptions of observed behavior and original code written against the public API surface.
 
 Use at your own risk. Don't crash the show.
 
-# !!! UNDER DEVELOPMENT !!!
