@@ -1,7 +1,8 @@
+# LXTater's MA3 DevKit
 ## ShowData
 - **[Attribute Definitions Dump](attribute-def-dump)**
 ---
-# Everything Below this line is filler/not real
+# Unfinished Sections : 
 ---
 ## User Interface
 - **[UI Overview](UI-Overview)**
