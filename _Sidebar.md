@@ -1,44 +1,92 @@
-## Base
+## ShowData
+- **[Attribute Definitions Dump](attribute-def-dump)**
+---
+# Everything Below this line is filler/not real
+---
+## User Interface
+- **[UI Overview](UI-Overview)**
+- **[Display Objects](UI-Display-Objects)**
+- **[Buttons & Controls](UI-Buttons-Controls)**
+- **[Popup & Confirm Dialogs](UI-Popups)**
+- **[Input Fields](UI-Input-Fields)**
+- **[Custom Screens](UI-Custom-Screens)**
 
-- **[Home](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Home)**
-- **[FAQ](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/FAQ)**
-- **[Setting up](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Setting-up)** **(start here)**
+## ShowData
+- **[ShowData Overview](ShowData-Overview)**
+- **[Objects](ShowData-Objects)**
+- **[Handles](ShowData-Handles)**
+- **[Iteration](ShowData-Iteration)**
+- **[Dump & Inspect](ShowData-Dump-Inspect)**
 
-## Main
+## DataPool
+- **[DataPool Overview](DataPool-Overview)**
+- **[Sequences](DataPool-Sequences)**
+- **[Cues](DataPool-Cues)**
+- **[Groups](DataPool-Groups)**
+- **[Presets](DataPool-Presets)**
+- **[Macros](DataPool-Macros)**
+- **[Executors](DataPool-Executors)**
 
-- **[Background games redeemer](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Background-games-redeemer)**
-- **[Commands](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Commands)**
-- **[Compatibility](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Compatibility)**
-- **[Configuration](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Configuration)**
-- **[ItemsMatcherPlugin](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/ItemsMatcherPlugin)**
-- **[Management](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Management)**
-- **[Performance](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Performance)**
-- **[Remote communication](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Remote-communication)**
-- **[Steam Family Sharing](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Steam-Family-Sharing)**
-- **[Trading](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Trading)**
+## Root
+- **[Root Overview](Root-Overview)**
+- **[World](Root-World)**
+- **[Patch](Root-Patch)**
+- **[Layout](Root-Layout)**
+- **[Timecode](Root-Timecode)**
 
-## Advanced
+## Plugin Dev
+- **[Plugin Dev Overview](Plugin-Dev-Overview)**
+- **[Plugin Structure](Plugin-Dev-Structure)**
+- **[Entry Points](Plugin-Dev-Entry-Points)**
+- **[Coroutines & Yield](Plugin-Dev-Coroutines)**
+- **[Callbacks & Signals](Plugin-Dev-Callbacks)**
+- **[Debugging](Plugin-Dev-Debugging)**
+- **[Plugin XML Format](Plugin-Dev-XML)**
+- **[Deploying Plugins](Plugin-Dev-Deploying)**
 
-- **[Command-line arguments](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Command-line-arguments)**
-- **[Deprecation](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Deprecation)**
-- **[Docker](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Docker)**
-- **[Extended FAQ](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Extended-FAQ)**
-- **[High-performance setup](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/High-performance-setup)**
-- **[IPC](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/IPC)**
-- **[Localization](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Localization)**
-- **[Logging](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Logging)**
-- **[Low-memory setup](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Low-memory-setup)**
-- **[MonitoringPlugin](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/MonitoringPlugin)**
-- **[Plugins](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Plugins)**
-- **[Security](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Security)**
-- **[SteamTokenDumperPlugin](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/SteamTokenDumperPlugin)**
-- **[Third-party](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Third-party)**
-- **[Two-factor authentication](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Two-factor-authentication)**
+## Reverse Engineer
+- **[RE Overview](RE-Overview)**
+- **[Dump Analysis](RE-Dump-Analysis)**
+- **[Memory Inspection](RE-Memory-Inspection)**
+- **[Undocumented Functions](RE-Undocumented)**
+- **[Version Diffing](RE-Version-Diffing)**
 
-## Developers
+## Commands
+- **[Commands Overview](Commands-Overview)**
+- **[gma.cmd](Commands-gma-cmd)**
+- **[Command Syntax](Commands-Syntax)**
+- **[Batch Execution](Commands-Batch)**
 
-- **[Compilation](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Compilation)**
-- **[Contributing guidelines](https://github.com/JustArchiNET/ArchiSteamFarm/blob/main/.github/CONTRIBUTING.md)**
-- **[License](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/License)**
-- **[Plugins development](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Plugins-development)**
-- **[Release cycle](https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Release-cycle)**
+## Lua API Reference
+- **[Lua API Overview](Lua-API-Overview)**
+- **[gma.show](Lua-API-gma-show)**
+- **[gma.gui](Lua-API-gma-gui)**
+- **[gma.timer](Lua-API-gma-timer)**
+- **[gma.network](Lua-API-gma-network)**
+- **[gma.user](Lua-API-gma-user)**
+- **[gma.sleep](Lua-API-gma-sleep)**
+
+## Object API
+- **[Object API Overview](Object-API-Overview)**
+- **[getobj](Object-API-getobj)**
+- **[setobj](Object-API-setobj)**
+- **[Classes & Types](Object-API-Classes)**
+- **[Properties](Object-API-Properties)**
+- **[Attributes](Object-API-Attributes)**
+
+## Object Free API
+- **[Object Free API Overview](Object-Free-API-Overview)**
+- **[Free Functions](Object-Free-API-Functions)**
+- **[Differences from Object API](Object-Free-API-Differences)**
+
+## Fixtures & Patch
+- **[Fixtures Overview](Fixtures-Overview)**
+- **[DMX Addressing](Fixtures-DMX)**
+- **[GDTF & Profiles](Fixtures-GDTF)**
+- **[Fixture Types](Fixtures-Types)**
+
+## Resources
+- **[Changelog](Resources-Changelog)**
+- **[Known Limitations](Resources-Known-Limitations)**
+- **[Community Links](Resources-Community)**
+- **[Contributing](Resources-Contributing)**
