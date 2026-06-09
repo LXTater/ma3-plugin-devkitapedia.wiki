@@ -17,26 +17,6 @@ MA3's Lua plugin API is powerful but barely documented. The official docs give y
 **Probes** = minimal test plugins that verify a single behavior. Run them on your build to confirm before you build on top.
 
 **Dev Tools** = utility plugins for inspecting the live UI tree, dumping object properties, and testing signal wiring without restarting the console.
-
----
-
-## Trust tiers
-
-Every claim in this repo is marked with one of three tiers.
-
-| Badge | Meaning |
-|-------|---------|
-| `[V] VERIFIED` | Tested on hardware, log output confirmed. Build on this. |
-| `[P] PROVISIONAL` | Reasoned from MA source or partial testing. Probably right, verify before depending on it. |
-| `[?] UNKNOWN` | Documented as a question. Needs a probe. |
-
-If an entry doesn't have a badge, treat it as `PROVISIONAL`.
-
----
-## Boundary markers
-
-Some techniques go beyond what MA officially supports. These are marked clearly so you know what you're getting into.
-
 ## Trust tiers
 
 Everything should include one of these tags
