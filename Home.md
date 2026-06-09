@@ -14,9 +14,9 @@ MA3's Lua plugin API is powerful but barely documented. The official docs give y
 - Screenshots where they help
 - Gotchas that will waste your afternoon if you don't know them
 
-**Probes** — minimal test plugins that verify a single behavior. Run them on your build to confirm before you build on top.
+**Probes** = minimal test plugins that verify a single behavior. Run them on your build to confirm before you build on top.
 
-**Dev Tools** — utility plugins for inspecting the live UI tree, dumping object properties, and testing signal wiring without restarting the console.
+**Dev Tools** = utility plugins for inspecting the live UI tree, dumping object properties, and testing signal wiring without restarting the console.
 
 ---
 
@@ -37,15 +37,31 @@ If an entry doesn't have a badge, treat it as `PROVISIONAL`.
 
 Some techniques go beyond what MA officially supports. These are marked clearly so you know what you're getting into.
 
-| Marker | Meaning |
-|--------|---------|
-| `[STD] STANDARD` | Uses the documented plugin API. Safe for production show files. |
-| `[UND] UNDOCUMENTED` | Uses real API surfaces that MA hasn't publicly documented. Works, but we're only guessing. |
-| `[SBX] SANDBOX EDGE` | Pushes against sandbox boundaries (editing `lib_menus`, etc.). Development/lab use. Understand that this should never go on a lighting console, and you can brick your entire showfile. |
-| `[WEB] WEBVIEW / JS` | Involves the WebView widget, HTML, or JavaScript execution inside the MA3 process. **Exposes the developer or end-user to a browser engine with file-system access.**  |
-| `[AI] AI Involvement` | If a certain task, plugin, etc has been created entirley by AI, or if generative AI was utilized and not 100% human vetted, it will have this tag.  |
+## Trust tiers
+
+Everything should include one of these tags
+
+| Badge | Meaning |
+|-------|---------|
+| `[V] VERIFIED` | Tested on hardware, log output confirmed. Build on this. |
+| `[P] PROVISIONAL` | Reasoned from MA source or partial testing. Probably right, verify before depending on it. |
+| `[?] UNKNOWN` | Pulled from an API dump, or similar. Needs a probe/testing. |
+
+If an entry doesn't have a badge, treat it as `PROVISIONAL`.
 
 ---
+# !!! UNDER DEVELOPMENT !!!
+## Boundary markers
+
+If we are stretching the abilities of the LUA sandbox, or there's a less-than-normal method to do something, please include one of these tags:
+| Marker | Meaning |
+|--------|---------|
+| `[UND] UNDOCUMENTED` | Uses real API surfaces that MA hasn't publicly documented. Works, but we're only guessing. |
+| `[SBX] SANDBOX` | Pushes against sandbox boundaries (editing `lib_menus`, injecting files into anywhere besides the datapool/gma3_library folders (colorthemes,media, etc) Understand that this should never go on a lighting console without extreme testing, as it can potentially lead you to reinstalling MA. |
+| `[AI] AI Involvement` |  If a certain task, plugin, etc has been created entirely by AI, or if generative AI was utilized, it should have this tag.  |
+
+---
+
 ## Tested on
 
 - **grandMA3 onPC v2.3.2.0**, Windows 111
