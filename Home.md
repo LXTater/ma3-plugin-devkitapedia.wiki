@@ -66,7 +66,7 @@ The current use of AI in this project has been limited to: Data Parsing (Scannin
 
 ## Disclaimer
 
-This is an unofficial community resource. Not affiliated with or endorsed by MA Lighting. All findings are based on reverse-engineering the publicly installed software on the developer's own machine. No proprietary source code is redistributed — only descriptions of observed behavior and original code written against the public API surface.
+This is an unofficial community resource. Not affiliated with or endorsed by MA Lighting. No proprietary source code is redistributed. This is mainly descriptions of observed behavior and original code written against the public API surface.
 
-Use at your own risk. Don't crash the show.
+Use at your own risk. Don't crash the show ;-)
 
