@@ -3,7 +3,7 @@
 
 Unofficial devkit and wiki for **grandMA3 plugin development**.
 
-MA3's Lua plugin API is powerful but barely documented. The official docs give you function signatures with no context, no examples, and no explanation of the dozens of undocumented capabilities buried in the engine. This repo fills that gap — every entry is tested on real hardware, by real humans. I have been so tired of scrounging Google's third or fourth page to see if someone has the right keyword. My CTRL + F keys have worn completely out.
+MA3's Lua plugin API is powerful but not entirely documented. I have been so tired of scrounging Google's third or fourth page to see if someone has the right keyword. My CTRL + F keys have worn completely out.
 
 ---
 
