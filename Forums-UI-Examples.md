@@ -15,13 +15,19 @@ Note to developers: If you do not wish to have your worked included here, please
 ### UI Examples By: [Nigel63](https://forum.malighting.com/user/5576-nigel63/)
 ###  Checkbox Dialog Example
 <details> <Summary>Click to Expand</summary>
+
+
 <p align="center">
   <img width="648" height="334" alt="image" src="https://github.com/user-attachments/assets/2be20cbc-6cd5-4bc0-ad92-34d6a5f12db1" />
 </p>
+
+
+
 ```LUA local pluginName = select(1, ...)
 local componentName = select(2, ...)
 local signalTable = select(3, ...)
 local myHandle = select(4, ...)
+
 function CreateCheckBoxDialog(displayHandle)  
  
    -- Get the index of the display on which to create the dialog.
@@ -241,6 +247,7 @@ function CreateCheckBoxDialog(displayHandle)
   applyButton.TextalignmentH = "Centre";
   applyButton.PluginComponent = myHandle
   applyButton.Clicked = "ApplyButtonClicked"  
+
   local cancelButton = buttonGrid:Append("Button");
   cancelButton.Anchors = {
     left = 1,
@@ -290,20 +297,28 @@ function CreateCheckBoxDialog(displayHandle)
   end
   
 end
+
 -- Run the plugin.
 return CreateCheckBoxDialog
   ```
 </details>
+
 ### Input Dialog
 <details> <Summary>Click to Expand</summary>
+
+
 <p align="center">
   <img width="472" height="294" alt="InputDlg" src="https://github.com/user-attachments/assets/529f24a5-770f-4f75-93c2-bf8a31dc8d23" />
 </p>
+
+
+
 ```LUA
 local pluginName = select(1, ...)
 local componentName = select(2, ...)
 local signalTable = select(3, ...)
 local myHandle = select(4, ...)
+
 function CreateInputDialog(displayHandle)  
  
    -- Get the index of the display on which to create the dialog.
@@ -630,6 +645,7 @@ function CreateInputDialog(displayHandle)
   applyButton.TextalignmentH = "Centre";
   applyButton.PluginComponent = myHandle
   applyButton.Clicked = "ApplyButtonClicked"  
+
   local cancelButton = buttonGrid:Append("Button");
   cancelButton.Anchors = {
     left = 1,
@@ -685,21 +701,29 @@ function CreateInputDialog(displayHandle)
   end   
   
 end
+
 -- Run the plugin.
 return CreateInputDialog
   
   ```
 </details>
+
 ### Fader Dialog
 <details> <Summary>Click to Expand</summary>
+
+
 <p align="center">
   <img width="470" height="286" alt="FaderDlg" src="https://github.com/user-attachments/assets/12a8054b-233c-49dd-a47c-c5d6ca4c2d4a" />
 </p>
+
+
+
 ```LUA
 local pluginName = select(1, ...)
 local componentName = select(2, ...)
 local signalTable = select(3, ...)
 local myHandle = select(4, ...)
+
 function CreateFaderDialog(displayHandle)  
  
    -- Get the index of the display on which to create the dialog.
@@ -874,6 +898,7 @@ function CreateFaderDialog(displayHandle)
   applyButton.TextalignmentH = "Centre";
   applyButton.PluginComponent = myHandle
   applyButton.Clicked = "ApplyButtonClicked"  
+
   local cancelButton = buttonGrid:Append("Button");
   cancelButton.Anchors = {
     left = 1,
@@ -923,18 +948,27 @@ function CreateFaderDialog(displayHandle)
   end
   
 end
+
 -- Run the plugin.
 return CreateFaderDialog
   
   ```
 </details>
+
+
 ---
 ### UI Examples By: [ahuramazda](https://forum.malighting.com/user/2423-ahuramazda/)
+
 ### Property Input Example
 <details> <Summary>Click to Expand</summary>
+
+
 <p align="center">
   <img width="209" height="62" alt="PropertyInput" src="https://github.com/user-attachments/assets/0a543838-f08a-480a-a195-e5ad2b148f7f" />
 </p>
+
+
+
 ```LUA
 return function ()
     local dialog = GetFocusDisplay().ScreenOverlay:Append('BaseInput')
@@ -951,11 +985,17 @@ return function ()
 end
   ```
 </details>
+
 ### Indicator Button Example
 <details> <Summary>Click to Expand</summary>
+
+
 <p align="center">
   <img width="211" height="58" alt="IndicatorButton" src="https://github.com/user-attachments/assets/a8e4371f-5542-475f-ac78-63905ea2ffe0" />
 </p>
+
+
+
 ```LUA
 return function ()
     local dialog = GetFocusDisplay().ScreenOverlay:Append('BaseInput')
@@ -967,13 +1007,20 @@ return function ()
 end
   ```
 </details>
+
 ### Scroll + Autoscroll Example
 <details> <Summary>Click to Expand</summary>
+
+
 [ScrollAndAutoScroll.webm](https://github.com/user-attachments/assets/52b86500-d604-48d1-9184-eae12a557582)
+
+
+
 ```LUA
 local my_table,this_component = select(3,...)
 local amount_of_lines = 1000
 local scroll_step = 2
+
 local function create_ui_object(parent,class,properties)
     local element = parent:Append(class)
     for k, v in pairs(properties) do
@@ -981,6 +1028,7 @@ local function create_ui_object(parent,class,properties)
     end
     return element, element[1], element[2]
 end
+
 return function ()
     local base_input,base_input_rows = create_ui_object(GetFocusDisplay().ScreenOverlay,'ShadedOverlay',{
         alignmenth = 'Center',
@@ -993,11 +1041,14 @@ return function ()
     base_input_rows[1].Size = 10
     base_input_rows[2].SizePolicy = 'Stretch'
     base_input_rows[2].Size = 1
+
     local scroll_container = create_ui_object(base_input,'ScrollContainer',{
         anchors = '0,0'
     })
+
     local scrollbox = create_ui_object(scroll_container,'ScrollBox',{
     })
+
     local text_view = create_ui_object(scrollbox,'UIObject',{
         text = string.rep('I\'m the line\n',amount_of_lines),
         ContentDriven = true,
@@ -1005,12 +1056,14 @@ return function ()
         font = 'Console20',
         BackColor = 'Global.Transparent'
     })
+
     local autoscroll_toggle = create_ui_object(base_input,'Button',{
         text = 'Toggle autoscroll',
         anchors = '0,1',
         clicked = 'autoscroll_toggle',
         PluginComponent = this_component
     })
+
     function my_table.autoscroll_toggle(caller)
         if caller.state == 1 then
             caller.state = 0
@@ -1018,6 +1071,7 @@ return function ()
             caller.state = 1
         end
     end
+
     local function scroll(_,_,cntxt)
         while IsObjectValid(cntxt) do
             if cntxt.state == 1 then
@@ -1026,16 +1080,24 @@ return function ()
             coroutine.yield(0)
         end
     end
+
     Timer(scroll,0,1,nil,autoscroll_toggle)
 end
   ```
 </details>
+
 ### Numeric Input Example
 <details> <Summary>Click to Expand</summary>
+
+
 <p align="center">
   <img width="239" height="297" alt="NumericInput" src="https://github.com/user-attachments/assets/486c1a4a-8bcf-4bbd-984d-06bfa1727272" />
 </p>
+
+
+
 ```LUA
+
 local function NumInput(title,value,length)
     local v
     local num_input = Root().Menus.TextInputNumOnly
@@ -1055,26 +1117,37 @@ local function NumInput(title,value,length)
     end
     return v
 end 
+
 local function num_input_test()
     Echo(NumInput('My num input','123',0))
 end 
+
 return num_input_test
   ```
 </details>
+
 ### Left Or Right Click Example
 <details> <Summary>Click to Expand</summary>
+
+
 <p align="center">
   <img width="243" height="142" alt="LeftOrRightClick" src="https://github.com/user-attachments/assets/3449b095-25fe-41dd-97d2-b56d32438cf5" />
 </p>
+
+
+
 ```LUA
 local my_table, my_handle = select(3, ...)
+
 my_table.click_handler = function(caller, _, buttonID)
   if buttonID == 1 then 
     PopupInput{caller = GetFocusDisplay(), items = {'one','two','three'}}
+
   else
     caller.state = caller.state==0 and 1 or 0
   end
 end
+
 return function()
   local dialog = GetFocusDisplay().ScreenOverlay:Append('BaseInput')
   dialog.H, dialog.W = 100, 300
@@ -1083,18 +1156,30 @@ return function()
   button.plugincomponent = my_handle
   button.clicked = 'click_handler'
 end
+
   ```
 </details>
+
 ---
+
 ### UI Examples By: [vasyl](https://forum.malighting.com/user/23740-vasyl)
 ### DynamicUIButtons
 <details> <Summary>Click to Expand</summary> <Summary>Click to Expand</summary>
+
+
 [DyanmicUIBUttons.webm](https://github.com/user-attachments/assets/8fa7e288-a4b1-423a-b979-ed2f755c46d8)
+
+
+
 ```LUA
 local signalTable = select(3, ...)
 local myHandle = select(4, ...)
 local my_table = select(3, ...)
+
+
 my_table.buttonCount = my_table.buttonCount or 1
+
+
 signalTable.buttonarray_handler = function(caller)
     local idx = 0
     if caller and caller.Name then
@@ -1103,19 +1188,24 @@ signalTable.buttonarray_handler = function(caller)
     end
     Printf('Button ' .. idx .. ' clicked!')
 end
+
 signalTable.addonebutton = function()
     my_table.buttonCount = my_table.buttonCount + 1
     MainPlugin()
 end
+
 signalTable.removeonebutton = function()
     if my_table.buttonCount > 1 then
         my_table.buttonCount = my_table.buttonCount - 1
         MainPlugin()
     end
 end
+
+
 function MainPlugin()
     local screenOverlay = GetFocusDisplay().ScreenOverlay
     screenOverlay:ClearUIChildren()
+
     local baseInput = GetFocusDisplay().ScreenOverlay:Append('BaseInput')
     baseInput.Name = 'DMXTesterWindow'
     baseInput.H = 0
@@ -1127,6 +1217,7 @@ function MainPlugin()
     baseInput[1][2].SizePolicy = 'Stretch'
     baseInput.AutoClose = 'No'
     baseInput.CloseOnEscape = 'Yes'
+
     local titleBar = baseInput:Append('TitleBar')
     titleBar.Columns = 2
     titleBar.Rows = 1
@@ -1134,14 +1225,17 @@ function MainPlugin()
     titleBar[2][2].SizePolicy = 'Fixed'
     titleBar[2][2].Size = 50
     titleBar.Texture = 'corner2'
+
     local titleBarIcon = titleBar:Append('TitleButton')
     titleBarIcon.Text = 'Dialog Example'
     titleBarIcon.Texture = 'corner1'
     titleBarIcon.Anchors = '0,0'
     titleBarIcon.Icon = 'star'
+
     local titleBarCloseButton = titleBar:Append('CloseButton')
     titleBarCloseButton.Anchors = '1,0'
     titleBarCloseButton.Texture = 'corner2'
+
     local dlgFrame = baseInput:Append('DialogFrame')
     dlgFrame.H = '100%'
     dlgFrame.W = '100%'
@@ -1153,20 +1247,24 @@ function MainPlugin()
     dlgFrame[2][1].SizePolicy = 'Fixed'
     dlgFrame[2][1].Size = 50
     dlgFrame[2][2].SizePolicy = 'Stretch'
+
     local buttongrid = dlgFrame:Append('UILayoutGrid')
     buttongrid.Columns = 1
     buttongrid.Rows = 2
     buttongrid.Anchors = { left = 0, right = 0, top = 0, bottom = 0 }
+
     local buttonPlus = buttongrid:Append('Button')
     buttonPlus.Icon = 'Plus'
     buttonPlus.Anchors = { left = 0, right = 0, top = 0, bottom = 0 }
     buttonPlus.clicked = 'addonebutton'
     buttonPlus.plugincomponent = myHandle
+
     local buttonMinus = buttongrid:Append('Button')
     buttonMinus.Icon = 'Minus'
     buttonMinus.Anchors = { left = 0, right = 0, top = 1, bottom = 1 }
     buttonMinus.clicked = 'removeonebutton'
     buttonMinus.plugincomponent = myHandle
+
     local buttonarray = dlgFrame:Append('UILayoutGrid')
     buttonarray.Columns = my_table.buttonCount
     buttonarray.Rows = 1
@@ -1180,6 +1278,7 @@ function MainPlugin()
         btn.plugincomponent = myHandle
     end
 end
+
 return MainPlugin
   ```
 </details>
