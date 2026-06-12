@@ -4,12 +4,12 @@
 ## User Interface
 - **[UI Overview](User-Interface-Overview)**  
 - **[Forums UI Examples](Forums-UI-Examples)**
+- **[Popups](UI-Popups)**
 ---
 # Unfinished Sections : 
 ```## User Interface
 - **[Display Objects](UI-Display-Objects)**
 - **[Buttons & Controls](UI-Buttons-Controls)**
-- **[Popup & Confirm Dialogs](UI-Popups)**
 - **[Input Fields](UI-Input-Fields)**
 - **[Custom Screens](UI-Custom-Screens)**
 
