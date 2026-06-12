@@ -12,6 +12,42 @@ Note to developers: If you do not wish to have your worked included here, please
 
 
 ---
+### UI Examples By: [Andreas](https://forum.malighting.com/user/120-andreas/)
+###  SelectedItem PopupInput example
+##Newly added. Not attched to the XML yet.
+<details> <Summary>Click To Expand</Summary>
+[PopupSelectedValue.webm](https://github.com/user-attachments/assets/a16a4ef9-fa89-4961-883a-67b86f0a71d0)
+
+```LUAlocal plugintable, thiscomponent = select(3, ...)
+
+local popuplists = {fruit = {'apple','banana','peach'}, animal = {'monkey','horse','dog','cat'}}
+
+function plugintable.mypopup(caller)
+  local itemlist = popuplists[caller.Name]
+  local _, choice = PopupInput{title = caller.Name, caller = caller:GetDisplay(), items = itemlist, selectedValue = caller.Text}
+  caller.Text = choice or caller.Text
+end
+  
+return function ()
+  local dialog = GetFocusDisplay().ScreenOverlay:Append('BaseInput')
+  dialog.H, dialog.W = 200, 400
+  dialog = dialog:Append('UILayoutGrid')
+  dialog.Rows = 2
+  
+  local button = dialog:Append('Button')
+  button.Anchors = '0,0'
+  button.Name, button.Text = 'fruit', 'please choose fruit'
+  button.PluginComponent, button.Clicked = thiscomponent, 'mypopup' 
+  
+  local button = dialog:Append('Button')
+  button.Anchors = '0,1'
+  button.Name, button.Text = 'animal', 'please choose animal'
+  button.PluginComponent, button.Clicked = thiscomponent, 'mypopup' 
+end
+
+```
+
+</details>
 ### UI Examples By: [Nigel63](https://forum.malighting.com/user/5576-nigel63/)
 ###  Checkbox Dialog Example
 <details> <Summary>Click to Expand</summary>
