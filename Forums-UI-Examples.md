@@ -14,7 +14,7 @@ Note to developers: If you do not wish to have your worked included here, please
 ---
 ### UI Examples By: [Andreas](https://forum.malighting.com/user/120-andreas/)
 ###  SelectedItem PopupInput example
-##Newly added. Not attched to the XML yet.
+### Newly added. Not attached to the XML yet.
 <details> <Summary>Click To Expand</Summary>
 [PopupSelectedValue.webm](https://github.com/user-attachments/assets/a16a4ef9-fa89-4961-883a-67b86f0a71d0)
 
