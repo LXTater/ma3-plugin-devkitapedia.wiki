@@ -3,7 +3,7 @@
 - **[Attribute Definitions Dump](attribute-def-dump)**
 ## User Interface
 - **[UI Overview](User-Interface-Overview)**  
-- **[Custom UI Examples](Forums-UI-Examples)**
+- **[Forums UI Examples](Forums-UI-Examples)**
 ---
 # Unfinished Sections : 
 ```## User Interface
