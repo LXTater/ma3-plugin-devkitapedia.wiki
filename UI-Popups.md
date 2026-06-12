@@ -102,9 +102,9 @@ Example code of a ScrollableItemList Group Picker. This is a standalone plugin, 
 <img alt="Screenshot 2026-06-12 160212" src="https://github.com/user-attachments/assets/ff5ca9c2-48c4-43f2-a45e-358fb4a02d2e" /></p>
 
 
-<details> <summary>Click to Expand</summary>
+<details> <summary>Click for Group Picker Code</summary>
 
-```lua
+```LUA
 -- grandMA3 Plugin: Standalone Group Picker
 -- Author: LXTater
 -- Website: www.LXTater.com
