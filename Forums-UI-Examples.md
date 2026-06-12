@@ -12,6 +12,7 @@ Note to developers: If you do not wish to have your worked included here, please
 
 
 ---
+
 ### UI Examples By: [Andreas](https://forum.malighting.com/user/120-andreas/)
 ###  SelectedItem PopupInput example
 ### Newly added. Not attached to the XML yet.
@@ -44,11 +45,14 @@ return function ()
   button.Name, button.Text = 'animal', 'please choose animal'
   button.PluginComponent, button.Clicked = thiscomponent, 'mypopup' 
 end
-
 ```
+</details> 
 
-</details>
-### UI Examples By: [Nigel63](https://forum.malighting.com/user/5576-nigel63/)
+
+
+***
+
+### UI Examples By: [Nigel63](https://forum.malighting.com/user/5576-nigel63/) 
 ###  Checkbox Dialog Example
 <details> <Summary>Click to Expand</summary>
 
