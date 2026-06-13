@@ -15,9 +15,11 @@ Note to developers: If you do not wish to have your worked included here, please
 
 ### UI Examples By: [Andreas](https://forum.malighting.com/user/120-andreas/)
 ###  SelectedItem PopupInput example
-### Newly added. Not attached to the XML yet.
+*Newly added. Not attached to the XML yet.*
 <details> <Summary>Click To Expand</Summary>
-[PopupSelectedValue.webm](https://github.com/user-attachments/assets/a16a4ef9-fa89-4961-883a-67b86f0a71d0)
+
+[PopupSelectedValue.webm](https://github.com/user-attachments/assets/102a08a4-7c41-4a00-86a9-41656bcb5cb4)
+
 
 ```LUAlocal plugintable, thiscomponent = select(3, ...)
 
