@@ -28,7 +28,7 @@ PopupInput({title:str, caller:handle, items:table:{{'str'|'int'|'lua'|'handle', 
 | `title` | string | the popup's title text |
 | `caller` | handle | the object the popup launches from |
 | `items` | table | the choices, placed inside of a LUA Table |
-| `selectedValue` | string | Highlights this item.[Example](https://github.com/LXTater/ma3-plugin-devkitapedia/wiki/Forums-UI-Examples#ui-examples-by-andreas) |
+| `selectedValue` | string | Highlights this item.[Example [SelectedItem PopupInput]](https://github.com/LXTater/ma3-plugin-devkitapedia/wiki/Forums-UI-Examples#ui-examples-by-andreas) |
 | `x`, `y` | [?] int | Screen Position?? |
 | `target` | handle |  |
 | `render_options` | table | row icons and numbering, see note below |
