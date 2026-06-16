@@ -12,19 +12,19 @@ The MA Manual actually does a really good job talking about this function, I hav
 
 
 ## Description
-
+ 
 The MessageBox Lua function is used to create pop-up message boxes. These can be simple or complex information pop-ups with many different options and user inputs.
-
+ 
 The message box contains multiple elements that must be defined in a table. This table is the single input argument to the function.
-
+ 
 The elements in the message box are displayed in alphabetical order.
-
+ 
 This function is part of the User Interface functions.
-
+ 
 ## Arguments
-
+ 
 **Table**: The input to the function must be formatted as a table using key-value pairs. The needed elements have default values that will be used if not overwritten. The values can be defined in any order if the key is defined.
-
+ 
 The table can have the following elements:
 - **title**: This is the title of the pop-up message box.
 - **titleTextColor**: This is the text color for the title text. The value is a number or string that refers to the **UI Colors** in the color theme. See the link below.
@@ -33,6 +33,7 @@ The table can have the following elements:
   The icons can be listed by navigating to the texture folder `ChangeDestination GraphicsRoot/TextureCollect/Textures` and then doing a `List` command. This shows a long list with numbers and names of all the textures in the Command Line History window.
 - **message**: This message text string is displayed in the main part of the pop-up. A new line can be created by adding a `\n` in the text.
 - **messageTextColor**: This is the text color for the message text. The value is a number or string that refers to the **UI Colors** in the color theme. See the link below.
+- **autoCloseOnInput**: This option defines if a Please (or Enter) from an input field closes the message box pop-up. The default value is **true**. Setting this to **false** keeps the message box open until it is explicitly closed. See Example 5 below.
 - **timeout**: The timeout value is an integer that indicates how long the message box is displayed in milliseconds. It will show a countdown timer at the top of the message area. When the countdown runs out, it will close the pop-up.
   When the timeout closes the pop-up, it returns a **success** element with a **true** value (see more about the return below). It was closed "normally".
 - **timeoutResultCancel**: This element can change the return to mimic a cancel of the pop-up, which returns a **false** instead of a **true** for the **success** element.
@@ -58,35 +59,31 @@ The table can have the following elements:
     - **1**: This defines the button as a radio button.
   - **values**: This is another table containing the different values available for the selector button. Each value element in the table has the following structure: `["string"]=integer`. The string is the name displayed for the value. The integer is the value returned and the one used for **selectedValue** (see above). See Example 6 below for an example of use.
 The table can contain some or all of the elements described above.
-
-
 A message box pop-up should have at least a title, message, and *either* a timeout *or* some basic command buttons. See the first three examples below.
-
+ 
 ## Return
-
+ 
 **Table**: The return from a message box pop-up is formatted in a table. The returned table adjusts to match the elements of the message box. For instance, if there are selection buttons in the message box, then there is another table inside the result table containing the return from the selection buttons. See the examples for details on how to retrieve the results. The table can contain the following elements:
-
+ 
 - **success**: This is a boolean - it returns true if the message box was closed by tapping a command button or by a timeout (see **timeoutResultCancel** above for exceptions).
 - **result**: This is an integer - it returns the value of the tapped command button or the timeout result ID.
 - **inputs** (only if the message box has inputs fields): This is a table with a list of the input fields' name and string value in a key-value pair table.
 - **states** (only if the message box has state buttons): This is a table with a list of the state buttons' name and boolean value in a key-value pair table.
 - **selectors** (only if the message box has selector buttons): This is a table with a list of the selector buttons' name and integer value in a key-value pair table.
-
 An error is thrown if the message box does not have inputs, states, and selectors, but the script tries to use the table elements.
-
+ 
 See the examples to see how to extract the results.
-
+ 
 ## Examples
-
+ 
 There are six different examples demonstrating different elements of the message box. The elements can be combined, but the examples highlight different functions.
-
+ 
 ### Example 1
 <img width="680" height="130" alt="Example1" src="https://github.com/user-attachments/assets/77889af3-69ef-450a-95da-bccaba25de68" />
-
-
-
+ 
+ 
 A simple message box pop-up that shows a single confirm button:
-
+ 
 ```lua
 return function ()
     -- This creates a small pop-up with a single button.
@@ -96,20 +93,19 @@ return function ()
             commands = {{value = 1, name = "Confirm"}}
         }
     )
-
+ 
     -- Print the content of the returned table.
     Printf("Success = "..tostring(returnTable.success))
     Printf("Result = "..returnTable.result)
 end
 ```
-
+ 
 ### Example 2
-
+ 
 <img width="675" height="218" alt="Example2" src="https://github.com/user-attachments/assets/637ffb11-e274-4746-9c71-3a612922232a" />
-
-
+ 
 This example opens a pop-up with some text and two command buttons:
-
+ 
 ```lua
 return function ()
     -- A table with two default buttons for the pop-up
@@ -117,7 +113,7 @@ return function ()
         {value = 2, name = "OK"},
         {value = 1, name = "Cancel"}
     }
-
+ 
     -- A table with the elements needed for the pop-up
     local messageTable = {
         icon = "object_smart",
@@ -126,23 +122,22 @@ return function ()
         message = "This is a message\nThat can have multiple lines",
         commands = defaultCommandButtons,
     }
-
+ 
     -- The creation on the actual pop-up with the result stored in a variable
     local returnTable = MessageBox(messageTable)
-
+ 
     -- Print the content of the returned table
     Printf("Success = "..tostring(returnTable.success))
     Printf("Result = "..returnTable.result)
 end
 ```
-
+ 
 ### Example 3
-
+ 
 <img width="700" height="205" alt="Example3" src="https://github.com/user-attachments/assets/e3488897-2574-4625-8cf2-f0508269a720" />
-
-
+ 
 This example displays a message box for 3 seconds and then closes itself:
-
+ 
 ```lua
 return function ()
     -- This variable contains the table used as argument for the messagebox
@@ -153,23 +148,22 @@ return function ()
         timeoutResultCancel = false,
         timeoutResultID = 99,
     }
-
+ 
     -- This creates the messagebox pop-up and store the return table in a variable
     local returnTable = MessageBox(messageTable)
-
+ 
     -- Print the content of the returned table
     Printf("Success = "..tostring(returnTable.success))
     Printf("Result = "..returnTable.result)
 end
 ```
-
+ 
 ### Example 4
 <img width="683" height="250" alt="Example4" src="https://github.com/user-attachments/assets/0c82ea82-3223-4e56-93c7-1258eebb08d5" />
-
-
-
+ 
+ 
 This example adds state buttons to the message box. The buttons are added to a table for a better overview.
-
+ 
 ```lua
 return function ()
     -- A table with two default buttons for the pop-up
@@ -184,7 +178,7 @@ return function ()
         {name = "State A", state = false},
         {name = "New State", state = false}
     }
-
+ 
     -- A table with the elements needed for the pop-up
     local messageTable = {
         icon = "object_smart",
@@ -194,28 +188,27 @@ return function ()
         commands = defaultCommandButtons,
         states = stateButtons,
     }
-
+ 
     -- The creation on the actual pop-up with the result stored in a variable
     local returnTable = MessageBox(messageTable)
-
+ 
     -- Print the content of the returned table
     Printf("Success = "..tostring(returnTable.success))
     Printf("Result = "..returnTable.result)
-
+ 
     -- Print a list with the state of the stateButtons
     for name,state in pairs(returnTable.states) do
         Printf("State '%s' = '%s'",name,tostring(state))
     end
 end
 ```
-
+ 
 ### Example 5
 <img width="686" height="354" alt="Example5" src="https://github.com/user-attachments/assets/72207da9-1cde-406f-971c-b9c43f56c485" />
-
-
-
+ 
+ 
 This example shows the input fields.
-
+ 
 ```lua
 return function ()
     -- A table with two default buttons for the pop-up
@@ -239,7 +232,7 @@ return function ()
     -- - "CueNumberInput" : number input styled for cue number
     -- - "RelCueNumberInput" : number input with the relative "delta" button
     -- - "IP4Prefix" : designed for inputting an IPv4 address allowing CIDR notation
-
+ 
     -- A table with the elements needed for the pop-up
     local messageTable = {
         icon = "object_smart",
@@ -248,11 +241,12 @@ return function ()
         message = 'Change the values in the input fields and click "Ok"',
         commands = defaultCommandButtons,
         inputs = inputFields,
+        autoCloseOnInput = false
     }
-
+ 
     -- The creation on the actual pop-up with the result stored in a variable
     local returnTable = MessageBox(messageTable)
-
+ 
     -- Print the content of the returned table
     Printf("Success = "..tostring(returnTable.success))
     Printf("Result = "..returnTable.result)
@@ -262,13 +256,12 @@ return function ()
     end
 end
 ```
-
+ 
 ### Example 6
 <img width="685" height="328" alt="Example6" src="https://github.com/user-attachments/assets/193cf913-4aba-4971-a808-8b7d33637518" />
-
-
+ 
 This example shows the different selector buttons.
-
+ 
 ```lua
 return function ()
     -- A table with two default buttons for the pop-up
@@ -283,7 +276,7 @@ return function ()
         { name="Radio Selector", selectedValue=2, type=1, values={["Radio1"]=1,["Radio2"]=2}},
         { name="Another Radio", selectedValue=3, type=1, values={["Radio3"]=3,["Radio4"]=4}}
     }
-
+ 
     -- State button to show grouping with swipe Selector button
     local stateButton = {
         {name = "State Button", state = false},
@@ -298,10 +291,10 @@ return function ()
         states = stateButton,
         selectors = selectorButtons,
     }
-
+ 
     -- The creation on the actual pop-up with the result stored in a variable
     local returnTable = MessageBox(messageTable)
-
+ 
     -- Print the content of the returned table
     Printf("Success = "..tostring(returnTable.success))
     Printf("Result = "..returnTable.result)
