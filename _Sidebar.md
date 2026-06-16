@@ -5,7 +5,7 @@
 - **[UI Overview](User-Interface-Overview)**  
 - **[Forums UI Examples](Forums-UI-Examples)**
 - **[Popups](UI-Popups)**
-- **[Easy Custom UI (MessageBox)](Message-Box-(Easy-UI!))
+- **[Easy Custom UI (MessageBox)](Message-Box-(Easy-UI!))**
 ---
 # Unfinished Sections : 
 ```## User Interface
