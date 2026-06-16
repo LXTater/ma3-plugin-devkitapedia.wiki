@@ -8,7 +8,7 @@ There is quite a restrictive limit on the amount of customization you can do to 
 
 The MA Manual actually does a really good job talking about this function, I have added it below:
 
-[MessageBox(Table) MA Manual](https://help.malighting.com/grandMA3/2.4/HTML/lua_objectfree_messagebox.html)
+[MessageBox(Table) MA Manual v2.4](https://help.malighting.com/grandMA3/2.4/HTML/lua_objectfree_messagebox.html)
 
 
 ## Description
