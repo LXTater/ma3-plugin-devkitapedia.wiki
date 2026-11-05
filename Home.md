@@ -7,7 +7,15 @@ MA3's Lua plugin API is powerful but not entirley documented. I have been so tir
 
 ## What's in here
 
-**Wiki** - Still Trying to build everything out.
+**Object API** — Object method pages (`Obj-*`): `Addr`, `Children`, `Get`, `Set`, `Count`, etc.
+
+**Object Free API** — Global function pages (`Free-*`): `Cmd`, `Printf`, `Root`, `ObjectList`, `Selection`, etc.
+
+**Lua Reference** — Overview pages: handles, interface functions, plugins, variables, progress bar, etc.
+
+**User Interface** — UI patterns: popups, message boxes, overview, forum examples.
+
+**ShowData** — Attribute definition dump.
 
 **Probes** : Test plugins meant to build on one another. For example, Probe 1: Dumps Sequences, Probe 2: takes info from probe 1, tries to change a setting from the sequence dump, Probe 3: Find and dump children of Sequecnes. Etc etc.
 
