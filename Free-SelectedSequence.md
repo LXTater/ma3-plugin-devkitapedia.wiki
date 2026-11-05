@@ -1,0 +1,28 @@
+# SelectedSequence() [V 2.2]
+
+## Description
+
+The SelectedSequence Lua function returns the handle of the selected sequence.
+
+## Arguments
+
+This function does not accept any arguments.
+
+## Return
+
+- **Handle**: The returned handle for the selected sequence.
+
+## Example
+
+This example prints all information about the selected sequence in the Command Line History using the Dump() function:
+
+> **Dump()**: The Dump() function returns a string with information about the object, for instance, the name, class, path of the object, its properties, and children. Learn more in the Dump() topic.
+
+```lua
+return function ()
+    -- The following prints the dump for the selected sequence object
+    Printf("=============== START OF DUMP ===============")
+    SelectedSequence():Dump()
+    Printf("================ END OF DUMP ================")
+end
+```

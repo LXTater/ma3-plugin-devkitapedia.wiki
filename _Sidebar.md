@@ -1,4 +1,4 @@
-# LXTater's MA3 DevKit
+﻿# LXTater's MA3 DevKit
 ## ShowData
 - **[Attribute Definitions Dump](attribute-def-dump)**
 ## User Interface
@@ -7,90 +7,168 @@
 - **[Popups](UI-Popups)**
 - **[Easy Custom UI (MessageBox)](Message-Box-(Easy-UI!))**
 ---
-# Unfinished Sections : 
-```## User Interface
-- **[Display Objects](UI-Display-Objects)**
-- **[Buttons & Controls](UI-Buttons-Controls)**
-- **[Input Fields](UI-Input-Fields)**
-- **[Custom Screens](UI-Custom-Screens)**
-
-## ShowData
-- **[ShowData Overview](ShowData-Overview)**
-- **[Objects](ShowData-Objects)**
-- **[Handles](ShowData-Handles)**
-- **[Iteration](ShowData-Iteration)**
-- **[Dump & Inspect](ShowData-Dump-Inspect)**
-
-## DataPool
-- **[DataPool Overview](DataPool-Overview)**
-- **[Sequences](DataPool-Sequences)**
-- **[Cues](DataPool-Cues)**
-- **[Groups](DataPool-Groups)**
-- **[Presets](DataPool-Presets)**
-- **[Macros](DataPool-Macros)**
-- **[Executors](DataPool-Executors)**
-
-## Root
-- **[Root Overview](Root-Overview)**
-- **[World](Root-World)**
-- **[Patch](Root-Patch)**
-- **[Layout](Root-Layout)**
-- **[Timecode](Root-Timecode)**
-
-## Plugin Dev
-- **[Plugin Dev Overview](Plugin-Dev-Overview)**
-- **[Plugin Structure](Plugin-Dev-Structure)**
-- **[Entry Points](Plugin-Dev-Entry-Points)**
-- **[Coroutines & Yield](Plugin-Dev-Coroutines)**
-- **[Callbacks & Signals](Plugin-Dev-Callbacks)**
-- **[Debugging](Plugin-Dev-Debugging)**
-- **[Plugin XML Format](Plugin-Dev-XML)**
-- **[Deploying Plugins](Plugin-Dev-Deploying)**
-
-## Reverse Engineer
-- **[RE Overview](RE-Overview)**
-- **[Dump Analysis](RE-Dump-Analysis)**
-- **[Memory Inspection](RE-Memory-Inspection)**
-- **[Undocumented Functions](RE-Undocumented)**
-- **[Version Diffing](RE-Version-Diffing)**
-
-## Commands
-- **[Commands Overview](Commands-Overview)**
-- **[gma.cmd](Commands-gma-cmd)**
-- **[Command Syntax](Commands-Syntax)**
-- **[Batch Execution](Commands-Batch)**
-
-## Lua API Reference
-- **[Lua API Overview](Lua-API-Overview)**
-- **[gma.show](Lua-API-gma-show)**
-- **[gma.gui](Lua-API-gma-gui)**
-- **[gma.timer](Lua-API-gma-timer)**
-- **[gma.network](Lua-API-gma-network)**
-- **[gma.user](Lua-API-gma-user)**
-- **[gma.sleep](Lua-API-gma-sleep)**
-
+## Lua Reference
+- **[Handle light_userdata](Handle-light_userdata)**
+- **[Interface Functions](Interface-Functions)**
+- **[Lua Functions Object API](Lua-Functions-Object-API)**
+- **[Lua Functions Object Free API](Lua-Functions-Object-Free-API)**
+- **[Plugins](Plugins)**
+- **[Progress Bar](Progress-Bar)**
+- **[Variable Functions](Variable-Functions)**
+- **[What is Lua](What-is-Lua)**
+---
 ## Object API
-- **[Object API Overview](Object-API-Overview)**
-- **[getobj](Object-API-getobj)**
-- **[setobj](Object-API-setobj)**
-- **[Classes & Types](Object-API-Classes)**
-- **[Properties](Object-API-Properties)**
-- **[Attributes](Object-API-Attributes)**
-
+- **[Addr](Obj-Addr)**
+- **[AddrNative](Obj-AddrNative)**
+- **[Children](Obj-Children)**
+- **[Count](Obj-Count)**
+- **[Dump](Obj-Dump)**
+- **[Export-Object](Obj-Export-Object)**
+- **[Get](Obj-Get)**
+- **[GetChildClass](Obj-GetChildClass)**
+- **[GetClass](Obj-GetClass)**
+- **[GetDependencies](Obj-GetDependencies)**
+- **[GetFaderText](Obj-GetFaderText)**
+- **[GetReferences](Obj-GetReferences)**
+- **[GetUIEditor](Obj-GetUIEditor)**
+- **[GetUISettings](Obj-GetUISettings)**
+- **[HasActivePlayback](Obj-HasActivePlayback)**
+- **[Import-Object](Obj-Import-Object)**
+- **[Ptr](Obj-Ptr)**
+- **[Set](Obj-Set)**
+- **[SetFader](Obj-SetFader)**
+---
 ## Object Free API
-- **[Object Free API Overview](Object-Free-API-Overview)**
-- **[Free Functions](Object-Free-API-Functions)**
-- **[Differences from Object API](Object-Free-API-Differences)**
-
-## Fixtures & Patch
-- **[Fixtures Overview](Fixtures-Overview)**
-- **[DMX Addressing](Fixtures-DMX)**
-- **[GDTF & Profiles](Fixtures-GDTF)**
-- **[Fixture Types](Fixtures-Types)**
-
-## Resources
-- **[Changelog](Resources-Changelog)**
-- **[Known Limitations](Resources-Known-Limitations)**
-- **[Community Links](Resources-Community)**
-- **[Contributing](Resources-Contributing)**
-```
+- **[AddFixtures](Free-AddFixtures)**
+- **[AddonVars](Free-AddonVars)**
+- **[BuildDetails](Free-BuildDetails)**
+- **[CheckDMXCollision](Free-CheckDMXCollision)**
+- **[CheckFIDCollision](Free-CheckFIDCollision)**
+- **[ClassExists](Free-ClassExists)**
+- **[CloseAllOverlays](Free-CloseAllOverlays)**
+- **[CloseUndo](Free-CloseUndo)**
+- **[Cmd](Free-Cmd)**
+- **[CmdIndirect](Free-CmdIndirect)**
+- **[CmdIndirectWait](Free-CmdIndirectWait)**
+- **[CmdObj](Free-CmdObj)**
+- **[ConfigTable](Free-ConfigTable)**
+- **[Confirm](Free-Confirm)**
+- **[CreateMultiPatch](Free-CreateMultiPatch)**
+- **[CreateUndo](Free-CreateUndo)**
+- **[CurrentEnvironment](Free-CurrentEnvironment)**
+- **[CurrentExecPage](Free-CurrentExecPage)**
+- **[CurrentProfile](Free-CurrentProfile)**
+- **[CurrentScreenConfig](Free-CurrentScreenConfig)**
+- **[CurrentUser](Free-CurrentUser)**
+- **[DataPool](Free-DataPool)**
+- **[DefaultDisplayPositions](Free-DefaultDisplayPositions)**
+- **[DelVar](Free-DelVar)**
+- **[DeskLocked](Free-DeskLocked)**
+- **[DeviceConfiguration](Free-DeviceConfiguration)**
+- **[DirList](Free-DirList)**
+- **[DrawPointer](Free-DrawPointer)**
+- **[DumpAllHooks](Free-DumpAllHooks)**
+- **[Echo](Free-Echo)**
+- **[ErrEcho](Free-ErrEcho)**
+- **[ErrPrintf](Free-ErrPrintf)**
+- **[ExportCSV](Free-ExportCSV)**
+- **[ExportJson](Free-ExportJson)**
+- **[Export-ObjectFree](Free-Export-ObjectFree)**
+- **[FileExists](Free-FileExists)**
+- **[FindTexture](Free-FindTexture)**
+- **[FirstDmxModeFixture](Free-FirstDmxModeFixture)**
+- **[FixtureType](Free-FixtureType)**
+- **[FromAddr](Free-FromAddr)**
+- **[GetApiDescriptor](Free-GetApiDescriptor)**
+- **[GetAttributeByUIChannel](Free-GetAttributeByUIChannel)**
+- **[GetAttributeCount](Free-GetAttributeCount)**
+- **[GetAttributeIndex](Free-GetAttributeIndex)**
+- **[GetButton](Free-GetButton)**
+- **[GetChannelFunction](Free-GetChannelFunction)**
+- **[GetChannelFunctionIndex](Free-GetChannelFunctionIndex)**
+- **[GetClassDerivationLevel](Free-GetClassDerivationLevel)**
+- **[GetCurrentCue](Free-GetCurrentCue)**
+- **[GetDebugFPS](Free-GetDebugFPS)**
+- **[GetDisplayByIndex](Free-GetDisplayByIndex)**
+- **[GetDisplayCollect](Free-GetDisplayCollect)**
+- **[GetDMXUniverse](Free-GetDMXUniverse)**
+- **[GetDMXValue](Free-GetDMXValue)**
+- **[GetExecutor](Free-GetExecutor)**
+- **[GetFocus](Free-GetFocus)**
+- **[GetFocusDisplay](Free-GetFocusDisplay)**
+- **[GetObjApiDescriptor](Free-GetObjApiDescriptor)**
+- **[GetPath](Free-GetPath)**
+- **[GetPathOverrideFor](Free-GetPathOverrideFor)**
+- **[GetPathSeparator](Free-GetPathSeparator)**
+- **[GetPathType](Free-GetPathType)**
+- **[GetPresetData](Free-GetPresetData)**
+- **[GetRTChannel](Free-GetRTChannel)**
+- **[GetRTChannelCount](Free-GetRTChannelCount)**
+- **[GetRTChannels](Free-GetRTChannels)**
+- **[GetSample](Free-GetSample)**
+- **[GetScreenContent](Free-GetScreenContent)**
+- **[GetSelectedAttribute](Free-GetSelectedAttribute)**
+- **[GetShowFileStatus](Free-GetShowFileStatus)**
+- **[GetSubfixture](Free-GetSubfixture)**
+- **[GetSubfixtureCount](Free-GetSubfixtureCount)**
+- **[GetTokenName](Free-GetTokenName)**
+- **[GetTokenNameByIndex](Free-GetTokenNameByIndex)**
+- **[GetTopModal](Free-GetTopModal)**
+- **[GetTopOverlay](Free-GetTopOverlay)**
+- **[GetUIChannelCount](Free-GetUIChannelCount)**
+- **[GetUIChannelIndex](Free-GetUIChannelIndex)**
+- **[GetUIChannels](Free-GetUIChannels)**
+- **[GetUIObjectAtPosition](Free-GetUIObjectAtPosition)**
+- **[GetVar](Free-GetVar)**
+- **[GlobalVars](Free-GlobalVars)**
+- **[HandleToInt](Free-HandleToInt)**
+- **[HandleToStr](Free-HandleToStr)**
+- **[HookObjectChange](Free-HookObjectChange)**
+- **[HostOS](Free-HostOS)**
+- **[HostSubType](Free-HostSubType)**
+- **[HostType](Free-HostType)**
+- **[Import-ObjectFree](Free-Import-ObjectFree)**
+- **[IncProgress](Free-IncProgress)**
+- **[IntToHandle](Free-IntToHandle)**
+- **[IsClassDerivedFrom](Free-IsClassDerivedFrom)**
+- **[IsObjectValid](Free-IsObjectValid)**
+- **[KeyboardObj](Free-KeyboardObj)**
+- **[MasterPool](Free-MasterPool)**
+- **[MessageBox](Free-MessageBox)**
+- **[MouseObj](Free-MouseObj)**
+- **[NeedShowSave](Free-NeedShowSave)**
+- **[ObjectList](Free-ObjectList)**
+- **[Patch](Free-Patch)**
+- **[Printf](Free-Printf)**
+- **[Programmer](Free-Programmer)**
+- **[ProgrammerPart](Free-ProgrammerPart)**
+- **[Pult](Free-Pult)**
+- **[ReleaseType](Free-ReleaseType)**
+- **[Root](Free-Root)**
+- **[SelectedFeature](Free-SelectedFeature)**
+- **[SelectedLayout](Free-SelectedLayout)**
+- **[SelectedSequence](Free-SelectedSequence)**
+- **[SelectedTimecode](Free-SelectedTimecode)**
+- **[SelectedTimer](Free-SelectedTimer)**
+- **[Selection](Free-Selection)**
+- **[SelectionCount](Free-SelectionCount)**
+- **[SelectionFirst](Free-SelectionFirst)**
+- **[SelectionNext](Free-SelectionNext)**
+- **[SerialNumber](Free-SerialNumber)**
+- **[SetLED](Free-SetLED)**
+- **[SetProgress](Free-SetProgress)**
+- **[SetProgressRange](Free-SetProgressRange)**
+- **[SetProgressText](Free-SetProgressText)**
+- **[SetVar](Free-SetVar)**
+- **[ShowData](Free-ShowData)**
+- **[ShowSettings](Free-ShowSettings)**
+- **[StartProgress](Free-StartProgress)**
+- **[StopProgress](Free-StopProgress)**
+- **[StrToHandle](Free-StrToHandle)**
+- **[TextInput](Free-TextInput)**
+- **[Time](Free-Time)**
+- **[Timer](Free-Timer)**
+- **[TouchObj](Free-TouchObj)**
+- **[Unhook](Free-Unhook)**
+- **[UnhookMultiple](Free-UnhookMultiple)**
+- **[UserVars](Free-UserVars)**
