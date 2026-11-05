@@ -7,11 +7,11 @@ MA3's Lua plugin API is powerful but not entirley documented. I have been so tir
 
 ## What's in here
 
-**Object API** — Object method pages (`Obj-*`): `Addr`, `Children`, `Get`, `Set`, `Count`, etc.
+**[Object API](Object-API)** — Object method pages (`Obj-*`): `Addr`, `Children`, `Get`, `Set`, `Count`, etc.
 
-**Object Free API** — Global function pages (`Free-*`): `Cmd`, `Printf`, `Root`, `ObjectList`, `Selection`, etc.
+**[Object Free API](Object-Free-API)** — Global function pages (`Free-*`): `Cmd`, `Printf`, `Root`, `ObjectList`, `Selection`, etc.
 
-**Lua Reference** — Overview pages: handles, interface functions, plugins, variables, progress bar, etc.
+**[Lua Reference](Lua-Reference)** — Overview pages: handles, interface functions, plugins, variables, progress bar, etc.
 
 **User Interface** — UI patterns: popups, message boxes, overview, forum examples.
 
